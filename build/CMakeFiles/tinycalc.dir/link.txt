@@ -1,0 +1,2 @@
+/usr/bin/ar qc libtinycalc.a CMakeFiles/tinycalc.dir/src/tinycalc.cpp.o
+/usr/bin/ranlib libtinycalc.a

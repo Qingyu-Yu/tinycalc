@@ -1,0 +1,6 @@
+/home/parallels/projects/cmake_test/tinycalc/install/lib/libtinycalc.a
+/home/parallels/projects/cmake_test/tinycalc/install/include/tinycalc/tinycalc.h
+/home/parallels/projects/cmake_test/tinycalc/install/lib/cmake/TinyCalc/TinyCalcTargets.cmake
+/home/parallels/projects/cmake_test/tinycalc/install/lib/cmake/TinyCalc/TinyCalcTargets-noconfig.cmake
+/home/parallels/projects/cmake_test/tinycalc/install/lib/cmake/TinyCalc/TinyCalcConfig.cmake
+/home/parallels/projects/cmake_test/tinycalc/install/lib/cmake/TinyCalc/TinyCalcConfigVersion.cmake
